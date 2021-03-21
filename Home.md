@@ -34,6 +34,7 @@ Returns an object with Backpack.tf's internal currency data for `Team Fortress 2
 * `quality` - The item's quality property (defaults to Unique).
 * `tradable` - The item's tradeable state (defaults to Tradable).
 * `craftable` - The item's craftable state (defaults to Craftable).
+* `priceindex` - The item's price index as a number (defaults to 0). 
 * `callback` - Optional, called when a response is available. If omitted the function returns a `promise`.
 
 Returns an object with the price history that corresponds to the `item` parameter.
