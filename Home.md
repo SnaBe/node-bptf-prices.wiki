@@ -15,7 +15,9 @@ const bptf = new bptfprices({ apiKey: 'XXXXXXXXXXXXXXXXXXXXXXXX' });
 ```
 
 ## Methods
-**Please note**: Function parameters are all supplied in a single object. If one or more are omitted, the function resorts to their default values.
+All methods support both `callbacks` and `async`/`await`.
+
+Also, **please note**: Function parameters are all supplied in a single object. If one or more are omitted, the function resorts to their default values.
 ### constructor (options)
 * `options` - An object containing valid `bptf-prices` constructor options. 
   * `apiKey` - Your Backpack.tf API key (This option is `required` for performing all the requests).
