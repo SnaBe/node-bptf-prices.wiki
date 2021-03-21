@@ -43,7 +43,7 @@ Returns an object with the price history that corresponds to the `item` paramete
 
 ### getPrices({ raw, since, callback })
 * `raw` - If set, modifies the raw value for the price index objects.
-* `since` - If set, only returns prices that have a last_update value greater than or equal to this UNIX time.
+* `since` - If set, only returns prices that have a `last_update` value greater than or equal to this UNIX time.
 * `callback` - Optional, called when a response is available. If omitted the function returns a `promise`.
 
 Returns an object with the `Team Fortress 2` `price schema`.
