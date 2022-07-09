@@ -22,7 +22,7 @@ Also, **please note**: Function parameters are all supplied in a single object. 
 * `options` - An object containing valid `bptf-prices` constructor options. 
   * `apiKey` - Your Backpack.tf API key (This option is `required` for performing all the requests).
 
-Constructs a new `bptf-prices` instance.
+Constructs a new `EconomyWrapper` instance.
 
 ### getCurrencies ({ raw, callback })
 * `raw` - If set, modifies the raw value for the price index objects.
