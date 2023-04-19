@@ -30,7 +30,7 @@ Constructs a new `EconomyWrapper` instance.
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
 
-Returns a [GetCurrenciesResponse](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L39) object with Backpack.tf's internal currency data for `Team Fortress 2`.
+Returns a [GetCurrenciesResponse](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L39) object with Backpack.tf's internal `currency` data for Team Fortress 2.
 
 ### getPriceHistory({ appid, item, quality, tradable, craftable, priceindex, callback })
 * `appid` - The app that owns the item (defaults to 440).
@@ -52,7 +52,7 @@ Returns a [GetPriceHistoryResponse](https://github.com/SnaBe/node-bptf-prices/bl
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
 
-Returns a [GetPricesResponse](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L93) object with the `Team Fortress 2` `price schema`.
+Returns a [GetPricesResponse](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L93) object with the Team Fortress 2 `price` schema.
 
 ### getSpecialItems({ appid, callback })
 * `appid` - The app that owns the item (defaults to 440).
