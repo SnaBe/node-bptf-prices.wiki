@@ -60,7 +60,7 @@ Returns a [GetPricesResponse](https://github.com/SnaBe/node-bptf-prices/blob/mai
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
 
-Returns a [GetSpecialItemsResponse object](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L142) with Backpack.tf's internal item placeholders corresponding to the `appid` parameter.
+Returns a [GetSpecialItemsResponse](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L142) object with Backpack.tf's internal item placeholders corresponding to the `appid` parameter.
 
 ## Examples
 For now, there are some examples available in the [test](https://github.com/SnaBe/node-bptf-prices/blob/main/test/test.js) directory. 
