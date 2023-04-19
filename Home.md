@@ -43,7 +43,7 @@ Returns a [GetCurrenciesResponse](https://github.com/SnaBe/node-bptf-prices/blob
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
 
-Returns a [GetPriceHistoryResponse](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L66) object with the price history that corresponds to the `item` parameter.
+Returns a [GetPriceHistoryResponse](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L66) object with the price history corresponding to the `item` parameter.
 
 ### getPrices({ raw, since, callback })
 * `raw` - If set, modifies the raw value for the price index objects.
