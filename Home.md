@@ -25,7 +25,7 @@ Also, **please note**: Function parameters are all supplied in a single object. 
 Constructs a new `EconomyWrapper` instance.
 
 ### getCurrencies ({ raw, callback })
-* `raw` - If set, modifies the raw value for the price index objects.
+* `raw` - If set, modifies the raw value for the price index objects by allowing or preventing averaging behavior.
 * `callback` - Optional, called when a response is available. If omitted the function returns a `promise`.
   * `error` - An `Error` object on failure, or `null` on success.
   * `response` - The response object.
@@ -46,7 +46,7 @@ Returns a [GetCurrenciesResponse](https://github.com/SnaBe/node-bptf-prices/blob
 Returns a [GetPriceHistoryResponse](https://github.com/SnaBe/node-bptf-prices/blob/main/index.d.ts#L66) object with the price history corresponding to the `item` parameter.
 
 ### getPrices({ raw, since, callback })
-* `raw` - If set, modifies the raw value for the price index objects.
+* `raw` - If set, modifies the raw value for the price index objects by allowing or preventing averaging behavior.
 * `since` - If set, only returns prices that have a `last_update` value greater than or equal to this UNIX time.
 * `callback` - Optional, called when a response is available. If omitted the function returns a `promise`.
   * `error` - An `Error` object on failure, or `null` on success.
